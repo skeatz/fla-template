@@ -1,40 +1,40 @@
-## Sample
+---
+title: Home
+hide:
+  - navigation
+  - toc
+---
 
-One more, finally. Or not? :)
+# Mi Portfolio - Fab Learning Academy
 
-Now:
-
-```
-$ some 
-```
-
-Look what she said:
-
-> This is it!
-
-### Subtitle
-
-And now this:
-
-- One
-- Two
-- Three
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed lacinia massa at tristique pulvinar. Vivamus non laoreet metus, tristique porttitor ipsum. Integer tellus ipsum, tincidunt sit amet dictum a, molestie eget dolor. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Aliquam semper semper neque, sit amet tincidunt turpis.
 
 
-#### As well
+---
 
-#### As this
+## Field activities
 
-### Another
+::cards:: cols=4
 
-[a link](https://aws.com)
+- title: Field activity 1
+  content: Robotics Race
+  url: https://www.scopesdf.org/scopesdf_lesson/genre-comprehension-wheel/#summary
+  image: ./images/image1.jpg
 
-More?
+- title: Field activity 2  
+  content: SHAPE BUILDERS
+  url: https://www.scopesdf.org/scopesdf_lesson/shape-builders/
+  image: ./images/image2.jpg
 
+- title: Field activity 3
+  content: SEQUENCE using Scratch
+  url: https://www.scopesdf.org/scopesdf_lesson/sequence-using-scratch/
+  image: ./images/image3.jpg
 
-Can we now have `the build`?
+- title: Field activity 4
+  content: Genre Comprehension Wheel
+  url: https://www.scopesdf.org/scopesdf_lesson/sequence-using-scratch/
+  image: ./images/image4.jpg
 
-NOW!
+::/cards::
 
-
-Not gonna work, is it?
